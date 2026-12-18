@@ -114,6 +114,10 @@ NiftyReg is an open-source software for efficient medical image registration.
 
 ## Deep learning
 
+### [MONAI](https://github.com/Project-MONAI/MONAI)
+
+> MONAI is a PyTorch-based, open-source framework for deep learning in healthcare imaging, with domain-specific networks, transforms, losses and metrics for medical image analysis.
+
 ### [NiftyNet](http://www.niftynet.io/)
 <img src="https://raw.githubusercontent.com/NifTK/NiftyNet/dev/niftynet-logo.png" alt="NiftyNet" width="100"/>
 > NiftyNet is a TensorFlow-based open-source convolutional neural networks (CNNs) platform for research in medical image analysis and image-guided therapy. NiftyNet’s modular structure is designed for sharing networks and pre-trained models.
