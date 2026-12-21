@@ -118,6 +118,14 @@ NiftyReg is an open-source software for efficient medical image registration.
 <img src="https://raw.githubusercontent.com/NifTK/NiftyNet/dev/niftynet-logo.png" alt="NiftyNet" width="100"/>
 > NiftyNet is a TensorFlow-based open-source convolutional neural networks (CNNs) platform for research in medical image analysis and image-guided therapy. NiftyNet’s modular structure is designed for sharing networks and pre-trained models.
 
+## Radiomics
+
+### [PyRadiomics](https://pyradiomics.readthedocs.io/)
+> Open-source Python package for the extraction of radiomics features from medical imaging, developed by the AIM lab at Harvard.
+
+### [pyradix](https://pyradix.com)
+> Open-source Python library for radiomics feature extraction with a Rust engine. IBSI-compliant by default, with a mode that reproduces PyRadiomics 3.1.0 feature values; reads NIfTI and NRRD.
+
 ## File formats
 
 ### [NIfTI - Neuroimaging Informatics Technology Initiative](https://nifti.nimh.nih.gov/)
